@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moscow Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌤 Moscow Weather</h1>
+            <p id="last-updated">Loading...</p>
+        </header>
+
+        <div id="loading-section">
+            <p class="loading">Fetching weather data...</p>
+        </div>
+
+        <div id="error-section" class="hidden"></div>
+
+        <div id="weather-section" class="hidden">
+            <div class="current-weather">
+                <h2>Current Weather</h2>
+                <div class="weather-main">
+                    <img id="weather-icon" src="" alt="Weather icon">
+                    <div>
+                        <p id="temperature" class="temperature">--°C</p>
+                        <p id="description">--</p>
+                    </div>
+                </div>
+                <div class="weather-details">
+                    <div class="detail">
+                        <span>💧 Humidity</span>
+                        <span id="humidity">--%</span>
+                    </div>
+                    <div class="detail">
+                        <span>💨 Wind</span>
+                        <span id="wind">-- m/s</span>
+                    </div>
+                    <div class="detail">
+                        <span>🌡 Feels like</span>
+                        <span id="feels-like">--°C</span>
+                    </div>
+                    <div class="detail">
+                        <span>📊 Pressure</span>
+                        <span id="pressure">-- hPa</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rain-forecast">
+                <h2>🌧 Rain Forecast (Next 2 Hours)</h2>
+                <div id="rain-status" class="rain-status">
+                    <p id="rain-message">Analyzing...</p>
+                    <div id="hourly-rain" class="hourly-rain"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
